@@ -1,0 +1,11 @@
+<resources>
+    <color name="navy_primary">#143968</color>
+    <color name="blue_primary">#2468B2</color>
+    <color name="orange_primary">#FF9F3A</color>
+    <color name="text_gray">#6B7280</color>
+    <color name="text_light_gray">#9CA3AF</color>
+
+    <color name="red_total">#D32F2F</color>
+    <color name="green_success">#10B981</color>
+
+</resources>
